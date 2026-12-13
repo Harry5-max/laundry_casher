@@ -1,0 +1,14 @@
+{
+  "name": "rapi-laundry-casher",
+  "version": "1.0.0",
+  "description": "Aplikasi Kasir Laundry (Rapi Laundry) dengan Backend JavaScript (Node.js + Express) dan UI React",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev": "node scripts/dev.js",
+    "server": "node backend/server.js",
+    "cli": "node backend/cli.js",
+    "build": "npm --prefix frontend run build",
+    "start": "node backend/server.js"
+  }
+}

@@ -1,0 +1,14 @@
+# Folder dependensi Node.js (tidak perlu di-upload ke GitHub)
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Hasil build produksi frontend
+frontend/dist/
+
+# File data transaksi lokal agar repo tetap bersih saat baru di-clone
+backend/data/transaksi.json
+
+# File environment dan log
+.env
+*.log

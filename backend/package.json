@@ -1,0 +1,16 @@
+{
+  "name": "rapi-laundry-backend",
+  "version": "1.0.0",
+  "description": "Backend JavaScript untuk aplikasi kasir Rapi Laundry",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "cli": "node cli.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "rapi-laundry-casher": "file:.."
+  }
+}
